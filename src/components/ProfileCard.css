@@ -1,0 +1,18 @@
+.profile-card {
+    width: 260px;
+    margin: 20px auto;
+    border: 2px solid #333;
+    text-align: center;
+    background-color: #fff;
+}
+
+.profile-name {
+    color: #2a2a2a;
+    margin-bottom: 10px;
+}
+
+.profile-age,
+.profile-location {
+    font-size: 18px;
+    color: #555;
+}
